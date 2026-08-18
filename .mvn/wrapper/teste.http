@@ -1,0 +1,23 @@
+### Criar Produto
+POST http://localhost:8080/produtos
+Content-Type: application/json
+
+{
+  "nome": "Bao de Carne",
+  "preco": 18.50,
+  "estoque": true
+}
+
+###
+
+GET http://localhost:8080/produtos/3
+
+
+###
+
+DELETE http://localhost:8080/produtos/3
+
+###
+
+GET http://localhost:8080/produtos
+
